@@ -1,0 +1,17 @@
+{
+  "name": "famille-sidibe-frontend",
+  "version": "1.0.0",
+  "description": "Frontend pour la gestion familiale Sidibé",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/",
+    "dev": "live-server --port=3000 --open=/ --watch=.",
+    "build": "echo 'Build completed - files ready for deployment'"
+  },
+  "keywords": ["famille", "frontend", "html", "css", "javascript"],
+  "author": "Famille Sidibé",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

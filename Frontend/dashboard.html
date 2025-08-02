@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famille Sidibé - Tableau de bord</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-heart"></i>
+                <h2>Famille Sidibé</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="active">
+                    <i class="fas fa-home"></i>
+                    <span>Tableau de bord</span>
+                </a>
+                <a href="members.html">
+                    <i class="fas fa-users"></i>
+                    <span>Membres</span>
+                </a>
+                <a href="genealogy.html">
+                    <i class="fas fa-tree"></i>
+                    <span>Généalogie</span>
+                </a>
+                <a href="events.html">
+                    <i class="fas fa-calendar"></i>
+                    <span>Événements</span>
+                </a>
+                <a href="gallery.html">
+                    <i class="fas fa-camera"></i>
+                    <span>Galerie</span>
+                </a>
+                <a href="documents.html">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Documents</span>
+                </a>
+                <a href="messages.html">
+                    <i class="fas fa-comment"></i>
+                    <span>Messages</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" id="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Déconnexion</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <button id="toggle-sidebar" class="toggle-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1>Tableau de bord</h1>
+                </div>
+                <div class="header-right">
+                    <div class="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="img/placeholder-user.jpg" alt="Photo de profil">
+                        <span>Mamadou Sidibé</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <h2>Bienvenue dans votre espace familial</h2>
+                    <p>Gérez votre famille, partagez des moments et restez connectés</p>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <p class="stat-label">Membres</p>
+                            <p class="stat-value" id="members-count">12</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="stat-info">
+                            <p class="stat-label">Événements</p>
+                            <p class="stat-value" id="events-count">3</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="stat-info">
+                            <p class="stat-label">Photos</p>
+                            <p class="stat-value" id="photos-count">156</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <p class="stat-label">Documents</p>
+                            <p class="stat-value" id="documents-count">8</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Navigation Cards -->
+                <div class="nav-cards-grid">
+                    <a href="members.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Membres de la famille</h3>
+                        <p>Gérez les profils et informations des membres</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Gérer les membres
+                        </button>
+                    </a>
+
+                    <a href="genealogy.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Arbre généalogique</h3>
+                        <p>Explorez l'histoire familiale</p>
+                        <button class="btn btn-primary">Voir l'arbre</button>
+                    </a>
+
+                    <a href="events.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <h3>Événements</h3>
+                        <p>Planifiez et suivez les événements familiaux</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Nouvel événement
+                        </button>
+                    </a>
+
+                    <a href="gallery.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Galerie photos</h3>
+                        <p>Partagez vos souvenirs en famille</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Ajouter des photos
+                        </button>
+                    </a>
+
+                    <a href="documents.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Documents</h3>
+                        <p>Stockez vos documents importants</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Ajouter un document
+                        </button>
+                    </a>
+
+                    <a href="messages.html" class="nav-card">
+                        <div class="nav-card-icon">
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <h3>Messages familiaux</h3>
+                        <p>Communiquez avec la famille</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Nouveau message
+                        </button>
+                    </a>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <h3>Activité récente</h3>
+                    <div class="activity-card">
+                        <div class="activity-list" id="activity-list">
+                            <!-- Activity items will be loaded dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

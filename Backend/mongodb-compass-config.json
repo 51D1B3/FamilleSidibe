@@ -1,0 +1,165 @@
+{
+  "name": "Famille Sidibé Database",
+  "description": "Base de données pour l'application Famille Sidibé",
+  "connectionString": "mongodb://localhost:27017/famille-sidibe",
+  "collections": [
+    {
+      "name": "users",
+      "description": "Utilisateurs de l'application",
+      "fields": [
+        "name",
+        "email",
+        "password",
+        "role",
+        "familyMemberId",
+        "isActive",
+        "lastLogin",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "familymembers",
+      "description": "Membres de la famille",
+      "fields": [
+        "name",
+        "email",
+        "phone",
+        "birthDate",
+        "address",
+        "relationship",
+        "role",
+        "photoUrl",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "events",
+      "description": "Événements familiaux",
+      "fields": [
+        "title",
+        "description",
+        "eventDate",
+        "eventTime",
+        "location",
+        "eventType",
+        "organizerId",
+        "attendeesCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "photos",
+      "description": "Photos de famille",
+      "fields": [
+        "title",
+        "description",
+        "photoUrl",
+        "album",
+        "photoDate",
+        "uploadedBy",
+        "tags",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "documents",
+      "description": "Documents partagés",
+      "fields": [
+        "title",
+        "description",
+        "documentUrl",
+        "documentType",
+        "fileSize",
+        "mimeType",
+        "uploadedBy",
+        "isPrivate",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "messages",
+      "description": "Messages entre membres",
+      "fields": [
+        "senderId",
+        "title",
+        "content",
+        "messageType",
+        "isAnnouncement",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    {
+      "name": "familyrelationships",
+      "description": "Relations familiales",
+      "fields": [
+        "personId",
+        "relatedPersonId",
+        "relationshipType",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  ],
+  "testData": {
+    "users": [
+      {
+        "email": "mamadou.sidibe@email.com",
+        "password": "password123",
+        "role": "admin"
+      },
+      {
+        "email": "aminata.sidibe@email.com",
+        "password": "password123",
+        "role": "admin"
+      },
+      {
+        "email": "ibrahim.sidibe@email.com",
+        "password": "password123",
+        "role": "member"
+      },
+      {
+        "email": "fatou.sidibe@email.com",
+        "password": "password123",
+        "role": "member"
+      }
+    ],
+    "familymembers": [
+      {
+        "name": "Mamadou Sidibé",
+        "relationship": "Père",
+        "role": "Chef de famille"
+      },
+      {
+        "name": "Aminata Sidibé",
+        "relationship": "Mère",
+        "role": "Mère de famille"
+      },
+      {
+        "name": "Ibrahim Sidibé",
+        "relationship": "Fils",
+        "role": "Fils aîné"
+      },
+      {
+        "name": "Fatou Sidibé",
+        "relationship": "Fille",
+        "role": "Fille"
+      },
+      {
+        "name": "Ousmane Sidibé",
+        "relationship": "Fils",
+        "role": "Fils cadet"
+      },
+      {
+        "name": "Aïssata Sidibé",
+        "relationship": "Fille",
+        "role": "Fille cadette"
+      }
+    ]
+  }
+} 

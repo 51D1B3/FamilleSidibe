@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famille Sidibé - Authentification</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-header">
+            <i class="fas fa-heart"></i>
+            <h1>Famille Sidibé</h1>
+            <p>Accédez à votre espace familial</p>
+        </div>
+
+        <div class="auth-card">
+            <div class="auth-card-header">
+                <h2>Authentification</h2>
+                <p>Connectez-vous ou créez votre compte familial</p>
+            </div>
+
+            <div class="auth-tabs">
+                <div class="auth-tabs-header">
+                    <button class="auth-tab active" data-tab="login">Connexion</button>
+                    <button class="auth-tab" data-tab="register">Inscription</button>
+                </div>
+
+                <div class="auth-tab-content active" id="login-tab">
+                    <form id="login-form" class="auth-form">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <div class="input-icon">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" placeholder="votre@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Mot de passe</label>
+                            <div class="input-icon">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="password" placeholder="••••••••" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+                    </form>
+                </div>
+
+                <div class="auth-tab-content" id="register-tab">
+                    <form id="register-form" class="auth-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <div class="input-icon">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="name" placeholder="Prénom Nom" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-email">Email</label>
+                            <div class="input-icon">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="register-email" placeholder="votre@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-password">Mot de passe</label>
+                            <div class="input-icon">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="register-password" placeholder="••••••••" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="relationship">Lien de parenté</label>
+                            <select id="relationship" required>
+                                <option value="">Sélectionner le lien</option>
+                                <option value="Père">Père</option>
+                                <option value="Mère">Mère</option>
+                                <option value="Fils">Fils</option>
+                                <option value="Fille">Fille</option>
+                                <option value="Frère">Frère</option>
+                                <option value="Sœur">Sœur</option>
+                                <option value="Grand-père">Grand-père</option>
+                                <option value="Grand-mère">Grand-mère</option>
+                                <option value="Oncle">Oncle</option>
+                                <option value="Tante">Tante</option>
+                                <option value="Cousin">Cousin</option>
+                                <option value="Cousine">Cousine</option>
+                                <option value="Autre">Autre</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Créer un compte</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
